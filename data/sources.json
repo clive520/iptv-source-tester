@@ -1,0 +1,530 @@
+[
+  {
+    "id": "zb-1",
+    "group": "live",
+    "category": "推薦在線源",
+    "name": "游魂直播源",
+    "url": "https://www.iyouhun.com/tv/zb",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-2",
+    "group": "live",
+    "category": "推薦在線源",
+    "name": "直播电视 IPV4 / 自动扫描直播源",
+    "url": "https://live.zbds.top/tv/iptv4.txt",
+    "ipType": "IPv4"
+  },
+  {
+    "id": "zb-3",
+    "group": "live",
+    "category": "推薦在線源",
+    "name": "咪咕 IPTV",
+    "url": "https://develop202.github.io/migu_video/interface.txt",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-4",
+    "group": "live",
+    "category": "推薦在線源",
+    "name": "IPTV 默认源 (Guovin)",
+    "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-5",
+    "group": "live",
+    "category": "推薦在線源",
+    "name": "IPTV IPv4 (Guovin)",
+    "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv4/result.m3u",
+    "ipType": "IPv4"
+  },
+  {
+    "id": "zb-6",
+    "group": "live",
+    "category": "推薦在線源",
+    "name": "IPTV IPv6 (Guovin)",
+    "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/ipv6/result.m3u",
+    "ipType": "IPv6"
+  },
+  {
+    "id": "zb-7",
+    "group": "live",
+    "category": "推薦在線源",
+    "name": "myIPTV IPv4",
+    "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv4.m3u",
+    "ipType": "IPv4"
+  },
+  {
+    "id": "zb-8",
+    "group": "live",
+    "category": "推薦在線源",
+    "name": "myIPTV IPv6",
+    "url": "https://raw.githubusercontent.com/suxuang/myIPTV/refs/heads/main/ipv6.m3u",
+    "ipType": "IPv6"
+  },
+  {
+    "id": "zb-9",
+    "group": "live",
+    "category": "推薦在線源",
+    "name": "FreeTV",
+    "url": "https://freetv.us.ci/live.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-10",
+    "group": "live",
+    "category": "純 IPv4",
+    "name": "M3U 格式直播源（带台标和EPG）",
+    "url": "https://live.zbds.top/tv/iptv4.m3u",
+    "ipType": "IPv4"
+  },
+  {
+    "id": "zb-11",
+    "group": "live",
+    "category": "純 IPv4",
+    "name": "BurningC4",
+    "url": "https://raw.githubusercontent.com/BurningC4/Chinese-IPTV/master/TV-IPV4.m3u",
+    "ipType": "IPv4"
+  },
+  {
+    "id": "zb-12",
+    "group": "live",
+    "category": "純 IPv4",
+    "name": "茶客源",
+    "url": "https://raw.githubusercontent.com/vamoschuck/TV/main/M3U",
+    "ipType": "IPv4"
+  },
+  {
+    "id": "zb-13",
+    "group": "live",
+    "category": "純 IPv6",
+    "name": "自动扫描直播源 IPTV6",
+    "url": "https://live.zbds.top/tv/iptv6.txt",
+    "ipType": "IPv6"
+  },
+  {
+    "id": "zb-14",
+    "group": "live",
+    "category": "純 IPv6",
+    "name": "M3U 格式直播源 IPTV6（带台标和EPG）",
+    "url": "https://live.zbds.top/tv/iptv6.m3u",
+    "ipType": "IPv6"
+  },
+  {
+    "id": "zb-15",
+    "group": "live",
+    "category": "純 IPv6",
+    "name": "范明明直播源",
+    "url": "https://raw.githubusercontent.com/fanmingming/live/main/tv/m3u/ipv6.m3u",
+    "ipType": "IPv6"
+  },
+  {
+    "id": "zb-16",
+    "group": "live",
+    "category": "純 IPv6",
+    "name": "范明明直播源（国内镜像加速）",
+    "url": "https://live.fanmingming.cn/tv/m3u/ipv6.m3u",
+    "ipType": "IPv6"
+  },
+  {
+    "id": "zb-17",
+    "group": "live",
+    "category": "純 IPv6",
+    "name": "YueChan 直播源",
+    "url": "https://raw.githubusercontent.com/YueChan/Live/main/IPTV.m3u",
+    "ipType": "IPv6"
+  },
+  {
+    "id": "zb-18",
+    "group": "live",
+    "category": "IPv4+IPv6",
+    "name": "Kimentanm 源（部分 IPv6）",
+    "url": "https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+    "ipType": "Dual"
+  },
+  {
+    "id": "zb-19",
+    "group": "live",
+    "category": "IPv4+IPv6",
+    "name": "BigBigGrandG 源（部分 IPv6）",
+    "url": "https://raw.githubusercontent.com/BigBigGrandG/IPTV-URL/release/Gather.m3u",
+    "ipType": "Dual"
+  },
+  {
+    "id": "zb-20",
+    "group": "live",
+    "category": "IPv4+IPv6",
+    "name": "YanG 集合源（部分 IPv6）",
+    "url": "https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u",
+    "ipType": "Dual"
+  },
+  {
+    "id": "zb-21",
+    "group": "live",
+    "category": "海外源",
+    "name": "JackTV 直播 {翻}",
+    "url": "https://php.946985.filegear-sg.me/jackTV.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-22",
+    "group": "live",
+    "category": "海外源",
+    "name": "海外 TV / 世界各地免费电视频道 (iptv-org)",
+    "url": "https://iptv-org.github.io/iptv/index.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-23",
+    "group": "live",
+    "category": "海外源",
+    "name": "中国大陆频道 (epg.pw)",
+    "url": "https://epg.pw/test_channels.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-24",
+    "group": "live",
+    "category": "海外源",
+    "name": "中国香港频道 (epg.pw)",
+    "url": "https://epg.pw/test_channels_hong_kong.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-25",
+    "group": "live",
+    "category": "海外源",
+    "name": "中国澳门频道 (epg.pw)",
+    "url": "https://epg.pw/test_channels_macau.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-26",
+    "group": "live",
+    "category": "海外源",
+    "name": "中国台湾频道 (epg.pw)",
+    "url": "https://epg.pw/test_channels_taiwan.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-27",
+    "group": "live",
+    "category": "海外源",
+    "name": "中国台湾频道 (iptv-org)",
+    "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-28",
+    "group": "live",
+    "category": "海外源",
+    "name": "新加坡频道 (epg.pw)",
+    "url": "https://epg.pw/test_channels_singapore.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-29",
+    "group": "live",
+    "category": "海外源",
+    "name": "马来西亚频道 (epg.pw)",
+    "url": "https://epg.pw/test_channels_malaysia.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-30",
+    "group": "live",
+    "category": "海外源",
+    "name": "世界各地免费电视频道 (Free-TV)",
+    "url": "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlist.m3u8",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-31",
+    "group": "live",
+    "category": "其他直播源",
+    "name": "虎牙一起看",
+    "url": "https://sub.ottiptv.cc/huyayqk.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-32",
+    "group": "live",
+    "category": "其他直播源",
+    "name": "斗鱼一起看",
+    "url": "https://sub.ottiptv.cc/douyuyqk.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-33",
+    "group": "live",
+    "category": "其他直播源",
+    "name": "YY 轮播",
+    "url": "https://sub.ottiptv.cc/yylunbo.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "zb-34",
+    "group": "live",
+    "category": "其他直播源",
+    "name": "哔哩哔哩直播源",
+    "url": "https://sub.ottiptv.cc/bililive.m3u",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-1",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "饭太硬接口",
+    "url": "http://www.饭太硬.net/tv",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-2",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "肥猫接口",
+    "url": "http://肥猫.net",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-3",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "摸鱼儿接口",
+    "url": "http://我不是.摸鱼儿.top",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-4",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "王小二放牛娃接口",
+    "url": "http://tvbox.王二小放牛娃.top",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-5",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "王小二放牛娃新接口",
+    "url": "https://9280.kstore.vip/newwex.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-6",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "哈基米",
+    "url": "https://17264.kstore.space/哈基米.png",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-7",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "动漫城接口",
+    "url": "https://www.yingm.cc/dm/dm.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-8",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "俊佬接口",
+    "url": "http://home.jundie.top:81/top98.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-9",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "道长接口",
+    "url": "https://cdn.gitmirror.com/bb/xduo/libs/master/index.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-10",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "南风接口",
+    "url": "https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-11",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "菜妮丝接口",
+    "url": "https://tv.菜妮丝.top",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-12",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "HG 接口",
+    "url": "https://api.hgyx.vip/hgyx.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-13",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "dxawi",
+    "url": "https://dxawi.github.io/0/0.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-14",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "小盒子单仓",
+    "url": "http://xhztv.top/xhz",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-15",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "小盒子 4K",
+    "url": "http://xhztv.top/4k.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-16",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "香雅情",
+    "url": "https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-17",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "宝盒 VIP",
+    "url": "https://raw.githubusercontent.com/guot55/YGBH/main/vip2.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-18",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "真心",
+    "url": "https://www.252035.xyz/z/FongMi.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-19",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "高天流云",
+    "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-20",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "分享",
+    "url": "https://raw.githubusercontent.com/maoystv/6/main/000.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-21",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "短剧",
+    "url": "http://box.ufuzi.com/tv/qq/短剧频道/api.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-22",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "东篱线路",
+    "url": "https://raw.githubusercontent.com/chitue/dongliTV/main/api.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-23",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "嗷呜线路",
+    "url": "https://9763.kstore.vip/aowu.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-24",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "L 佬线路",
+    "url": "https://android.lushunming.qzz.io/json/index.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-25",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "苹果 CMS 资源站",
+    "url": "https://pastebin.com/raw/gtbKvnE1",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-26",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "星光影库",
+    "url": "https://xkykmovie.com/api/tvbox/config",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-27",
+    "group": "tvbox",
+    "category": "單倉",
+    "name": "潇洒单仓",
+    "url": "https://9877.kstore.space/AnotherDS/api.json",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-28",
+    "group": "tvbox",
+    "category": "多倉",
+    "name": "游魂多仓",
+    "url": "https://www.iyouhun.com/tv/dc",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-29",
+    "group": "tvbox",
+    "category": "多倉",
+    "name": "游魂多仓（备）",
+    "url": "https://www.iyouhun.com/tv/yh",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-30",
+    "group": "tvbox",
+    "category": "多倉",
+    "name": "小盒子多仓",
+    "url": "http://xhztv.top/dc/",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-31",
+    "group": "tvbox",
+    "category": "多倉",
+    "name": "小盒子多仓（备）",
+    "url": "http://xhztv.top/DC.txt",
+    "ipType": "Auto"
+  },
+  {
+    "id": "tv-32",
+    "group": "tvbox",
+    "category": "多倉",
+    "name": "拾光多仓",
+    "url": "http://xmbjm.fh4u.org/dc.txt",
+    "ipType": "Auto"
+  }
+]

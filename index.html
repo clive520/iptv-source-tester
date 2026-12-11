@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IPTV 直播源 & TVBox 接口測速工具</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">📡</div>
+        <div>
+          <h1>IPTV 直播源測速工具</h1>
+          <p class="subtitle">即時檢測可用性、回應延遲、頻道數，支援多維度排序與匯出</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button id="btn-load-snapshot" class="btn btn-ghost" title="載入 GitHub Actions 定時檢測的伺服器端結果（不受 CORS 與 HTTP 限制）">
+          ☁️ 載入雲端快照
+        </button>
+        <button id="btn-open-import" class="btn btn-ghost">＋ 新增 / 匯入</button>
+        <button id="btn-export" class="btn btn-ghost">📋 匯出可用清單</button>
+        <button id="btn-start-test" class="btn btn-primary">▶ 開始測速</button>
+      </div>
+    </header>
+
+    <!-- Stats Row -->
+    <section class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-label">目前清單</span>
+        <strong id="stat-total" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card stat-ok">
+        <span class="stat-label">可用 (含可達)</span>
+        <strong id="stat-ok" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card stat-fail">
+        <span class="stat-label">失敗 / 超時</span>
+        <strong id="stat-fail" class="stat-value">0</strong>
+      </div>
+      <div class="stat-card stat-speed">
+        <span class="stat-label">平均延遲</span>
+        <strong id="stat-avg" class="stat-value">--</strong>
+      </div>
+      <div class="stat-card stat-fast">
+        <span class="stat-label">最快來源</span>
+        <strong id="stat-fastest" class="stat-value truncate">--</strong>
+      </div>
+    </section>
+
+    <!-- Progress Bar -->
+    <div id="progress-wrap" class="progress-wrap hidden">
+      <div class="progress-info">
+        <span id="progress-text">正在測速... 0 / 0</span>
+        <span id="progress-pct">0%</span>
+      </div>
+      <div class="progress-track">
+        <div id="progress-bar" class="progress-bar"></div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <section class="controls-panel">
+      <div class="controls-row">
+        <div class="group-tabs" role="tablist">
+          <button class="tab-btn active" data-group="live">📺 直播源 <span class="badge" id="count-live">0</span></button>
+          <button class="tab-btn" data-group="tvbox">📦 單倉 / 多倉 <span class="badge" id="count-tvbox">0</span></button>
+          <button class="tab-btn" data-group="all">🌐 全部 <span class="badge" id="count-all">0</span></button>
+        </div>
+
+        <div class="settings-inline">
+          <label class="inline-field">
+            <span>GitHub 代理</span>
+            <select id="select-proxy">
+              <option value="">直連 (不使用代理)</option>
+              <option value="https://ghfast.top/">ghfast.top</option>
+              <option value="https://gh-proxy.com/">gh-proxy.com</option>
+            </select>
+          </label>
+          <label class="inline-field">
+            <span>逾時</span>
+            <select id="select-timeout">
+              <option value="5000">5 秒</option>
+              <option value="8000" selected>8 秒</option>
+              <option value="12000">12 秒</option>
+            </select>
+          </label>
+          <label class="inline-field">
+            <span>並發</span>
+            <select id="select-concurrency">
+              <option value="4">4</option>
+              <option value="6" selected>6</option>
+              <option value="10">10</option>
+            </select>
+          </label>
+        </div>
+      </div>
+
+      <div class="controls-row">
+        <div id="category-pills" class="category-pills"></div>
+      </div>
+
+      <div class="controls-row search-sort-row">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input id="input-search" type="search" placeholder="搜尋名稱或網址..." />
+        </div>
+
+        <div class="filter-sort-group">
+          <select id="select-status-filter">
+            <option value="all">狀態：全部</option>
+            <option value="ok">僅看可用</option>
+            <option value="fail">僅看失敗 / 超時</option>
+            <option value="untested">僅看未測試</option>
+          </select>
+
+          <select id="select-sort">
+            <option value="latency-asc">排序：延遲由快到慢</option>
+            <option value="latency-desc">排序：延遲由慢到快</option>
+            <option value="status">排序：可用狀態優先</option>
+            <option value="channels-desc">排序：頻道數多到少</option>
+            <option value="size-desc">排序：檔案大小大到小</option>
+            <option value="name-asc">排序：名稱 A → Z</option>
+            <option value="default">排序：預設順序</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="notice-bar">
+        <span>💡 提示：瀏覽器直接測速時，部分網站未開放 CORS 跨網域讀取，系統會自動降級偵測「伺服器可達性與延遲」；若網站為 <code>http://</code> 且本頁在 HTTPS 下開啟，瀏覽器會阻擋混合內容，可點擊右上角「☁️ 載入雲端快照」查看 GitHub Actions 實測結果。</span>
+        <span id="snapshot-time" class="snapshot-time"></span>
+      </div>
+    </section>
+
+    <!-- Results Table -->
+    <section class="table-wrap">
+      <table class="results-table">
+        <thead>
+          <tr>
+            <th class="col-idx">#</th>
+            <th class="sortable" data-sort="name">名稱 / 分類</th>
+            <th>網址</th>
+            <th class="sortable" data-sort="status">狀態</th>
+            <th class="sortable" data-sort="latency">延遲</th>
+            <th class="sortable" data-sort="channels">頻道數 / 大小</th>
+            <th class="col-actions">操作</th>
+          </tr>
+        </thead>
+        <tbody id="results-tbody"></tbody>
+      </table>
+      <div id="empty-state" class="empty-state hidden">
+        沒有符合條件的項目，請調整篩選或搜尋關鍵字。
+      </div>
+    </section>
+  </div>
+
+  <!-- Import Modal -->
+  <div id="import-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>新增 / 匯入自訂網址</h2>
+        <button id="btn-close-import" class="icon-btn">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-hint">每行一筆，支援 <code>網址 # 名稱</code> 格式或純網址（會自動儲存於瀏覽器本機）：</p>
+        <textarea id="textarea-import" rows="8" placeholder="https://example.com/live.m3u # 我的測試直播源&#10;https://example.com/tv.txt # 備用來源"></textarea>
+        <div class="import-options">
+          <label class="inline-field">
+            <span>加入群組</span>
+            <select id="import-group">
+              <option value="live">直播源</option>
+              <option value="tvbox">單倉 / 多倉</option>
+            </select>
+          </label>
+          <label class="inline-field">
+            <span>分類名稱</span>
+            <input id="import-category" type="text" value="自訂來源" />
+          </label>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="btn-clear-custom" class="btn btn-danger-ghost">清除所有自訂</button>
+        <div class="modal-footer-right">
+          <button id="btn-cancel-import" class="btn btn-ghost">取消</button>
+          <button id="btn-confirm-import" class="btn btn-primary">加入清單</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
