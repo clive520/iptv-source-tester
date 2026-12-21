@@ -1,269 +1,283 @@
 {
-  "updatedAt": "2026-12-21T13:42:22.990Z",
+  "updatedAt": "2026-12-21T23:53:20.533Z",
   "results": {
-    "zb-3": {
+    "zb-4": {
       "ok": true,
       "status": 200,
-      "latency": 106,
-      "size": 469,
-      "channels": 1
+      "latency": 297,
+      "size": 396412,
+      "channels": 1619
     },
     "zb-5": {
       "ok": true,
       "status": 200,
-      "latency": 112,
+      "latency": 310,
       "size": 106329,
       "channels": 473
     },
-    "zb-4": {
+    "zb-3": {
       "ok": true,
       "status": 200,
-      "latency": 123,
-      "size": 396412,
-      "channels": 1619
+      "latency": 327,
+      "size": 469,
+      "channels": 1
     },
     "zb-6": {
       "ok": true,
       "status": 200,
-      "latency": 128,
+      "latency": 343,
       "size": 330476,
       "channels": 1303
     },
     "zb-7": {
       "ok": true,
       "status": 200,
-      "latency": 46,
+      "latency": 65,
       "size": 268845,
       "channels": 1274
-    },
-    "zb-8": {
-      "ok": true,
-      "status": 200,
-      "latency": 57,
-      "size": 200521,
-      "channels": 862
     },
     "zb-11": {
       "ok": true,
       "status": 200,
-      "latency": 38,
+      "latency": 57,
       "size": 8021,
       "channels": 58
+    },
+    "zb-8": {
+      "ok": true,
+      "status": 200,
+      "latency": 111,
+      "size": 200521,
+      "channels": 862
+    },
+    "zb-13": {
+      "ok": true,
+      "status": 200,
+      "latency": 64,
+      "size": 267,
+      "channels": 2
     },
     "zb-12": {
       "ok": true,
       "status": 200,
-      "latency": 58,
+      "latency": 124,
       "size": 147124,
       "channels": 904
-    },
-    "zb-14": {
-      "ok": true,
-      "status": 200,
-      "latency": 96,
-      "size": 282,
-      "channels": 1
-    },
-    "zb-9": {
-      "ok": true,
-      "status": 200,
-      "latency": 204,
-      "size": 36419,
-      "channels": 153
     },
     "zb-15": {
       "ok": true,
       "status": 200,
-      "latency": 47,
+      "latency": 57,
       "size": 25215,
       "channels": 82
+    },
+    "zb-9": {
+      "ok": true,
+      "status": 200,
+      "latency": 284,
+      "size": 35708,
+      "channels": 150
     },
     "zb-17": {
       "ok": true,
       "status": 200,
-      "latency": 4,
+      "latency": 80,
       "size": 33681,
       "channels": 96
     },
     "zb-18": {
       "ok": true,
       "status": 200,
-      "latency": 6,
+      "latency": 19,
       "size": 22334,
       "channels": 122
-    },
-    "zb-19": {
-      "ok": true,
-      "status": 200,
-      "latency": 66,
-      "size": 329793,
-      "channels": 1956
-    },
-    "zb-20": {
-      "ok": true,
-      "status": 200,
-      "latency": 8,
-      "size": 26227,
-      "channels": 123
-    },
-    "zb-10": {
-      "ok": true,
-      "status": 200,
-      "latency": 358,
-      "size": 73755,
-      "channels": 311
-    },
-    "zb-22": {
-      "ok": true,
-      "status": 200,
-      "latency": 305,
-      "size": 2647872,
-      "channels": 11594
     },
     "zb-16": {
       "ok": true,
       "status": 200,
-      "latency": 472,
+      "latency": 123,
       "size": 25215,
       "channels": 82
     },
-    "zb-24": {
+    "zb-20": {
       "ok": true,
       "status": 200,
-      "latency": 165,
-      "size": 14737,
-      "channels": 46
+      "latency": 66,
+      "size": 26227,
+      "channels": 123
+    },
+    "zb-19": {
+      "ok": true,
+      "status": 200,
+      "latency": 104,
+      "size": 329793,
+      "channels": 1956
+    },
+    "zb-22": {
+      "ok": true,
+      "status": 200,
+      "latency": 93,
+      "size": 2647872,
+      "channels": 11594
+    },
+    "zb-14": {
+      "ok": true,
+      "status": 200,
+      "latency": 500,
+      "size": 282,
+      "channels": 1
+    },
+    "zb-2": {
+      "ok": true,
+      "status": 200,
+      "latency": 995,
+      "size": 36531,
+      "channels": 425
+    },
+    "zb-10": {
+      "ok": true,
+      "status": 200,
+      "latency": 658,
+      "size": 76348,
+      "channels": 320
+    },
+    "zb-21": {
+      "ok": false,
+      "status": 403,
+      "latency": 322,
+      "error": "HTTP 403"
+    },
+    "zb-27": {
+      "ok": true,
+      "status": 200,
+      "latency": 11,
+      "size": 5870,
+      "channels": 32
     },
     "zb-23": {
       "ok": true,
       "status": 200,
-      "latency": 186,
-      "size": 503556,
-      "channels": 1604
+      "latency": 291,
+      "size": 524029,
+      "channels": 1668
+    },
+    "zb-24": {
+      "ok": true,
+      "status": 200,
+      "latency": 216,
+      "size": 14724,
+      "channels": 46
     },
     "zb-25": {
       "ok": true,
       "status": 200,
-      "latency": 41,
+      "latency": 218,
       "size": 6134,
       "channels": 19
     },
     "zb-26": {
       "ok": true,
       "status": 200,
-      "latency": 27,
-      "size": 18399,
-      "channels": 58
-    },
-    "zb-21": {
-      "ok": false,
-      "status": 403,
-      "latency": 555,
-      "error": "HTTP 403"
-    },
-    "zb-27": {
-      "ok": true,
-      "status": 200,
-      "latency": 17,
-      "size": 5870,
-      "channels": 32
+      "latency": 210,
+      "size": 17761,
+      "channels": 56
     },
     "zb-30": {
       "ok": true,
       "status": 200,
-      "latency": 9,
+      "latency": 28,
       "size": 588841,
       "channels": 2202
-    },
-    "zb-2": {
-      "ok": true,
-      "status": 200,
-      "latency": 1107,
-      "size": 35302,
-      "channels": 412
-    },
-    "zb-13": {
-      "ok": true,
-      "status": 200,
-      "latency": 942,
-      "size": 267,
-      "channels": 2
     },
     "zb-28": {
       "ok": true,
       "status": 200,
-      "latency": 124,
-      "size": 4654,
-      "channels": 15
+      "latency": 228,
+      "size": 4014,
+      "channels": 13
     },
     "zb-29": {
       "ok": true,
       "status": 200,
-      "latency": 138,
-      "size": 11877,
-      "channels": 37
+      "latency": 216,
+      "size": 12187,
+      "channels": 38
     },
     "zb-33": {
       "ok": true,
       "status": 200,
-      "latency": 794,
-      "size": 111838,
-      "channels": 530
+      "latency": 601,
+      "size": 113784,
+      "channels": 539
     },
-    "zb-31": {
+    "zb-1": {
       "ok": true,
       "status": 200,
-      "latency": 988,
-      "size": 196946,
-      "channels": 1017
+      "latency": 1887,
+      "size": 541734,
+      "channels": 7568
     },
     "zb-34": {
       "ok": true,
       "status": 200,
-      "latency": 924,
-      "size": 153487,
-      "channels": 775
+      "latency": 595,
+      "size": 37964,
+      "channels": 189
     },
     "zb-32": {
       "ok": true,
       "status": 200,
-      "latency": 1086,
-      "size": 174828,
-      "channels": 926
+      "latency": 759,
+      "size": 173604,
+      "channels": 919
     },
-    "tv-5": {
+    "zb-31": {
       "ok": true,
       "status": 200,
-      "latency": 797,
-      "size": 33846,
-      "channels": 98
-    },
-    "tv-2": {
-      "ok": true,
-      "status": 200,
-      "latency": 1142,
-      "size": 36313,
-      "channels": null
-    },
-    "tv-4": {
-      "ok": true,
-      "status": 200,
-      "latency": 1101,
-      "size": 20660,
-      "channels": null
-    },
-    "tv-3": {
-      "ok": true,
-      "status": 200,
-      "latency": 1173,
-      "size": 20275,
-      "channels": null
+      "latency": 770,
+      "size": 192506,
+      "channels": 995
     },
     "tv-1": {
       "ok": true,
       "status": 200,
-      "latency": 2415,
+      "latency": 567,
       "size": 13012,
+      "channels": null
+    },
+    "tv-5": {
+      "ok": true,
+      "status": 200,
+      "latency": 1012,
+      "size": 33846,
+      "channels": 98
+    },
+    "tv-3": {
+      "ok": true,
+      "status": 200,
+      "latency": 1180,
+      "size": 19160,
+      "channels": null
+    },
+    "tv-6": {
+      "ok": true,
+      "status": 200,
+      "latency": 1068,
+      "size": 59960,
+      "channels": 161
+    },
+    "tv-10": {
+      "ok": true,
+      "status": 200,
+      "latency": 13,
+      "size": 71753,
+      "channels": null
+    },
+    "tv-2": {
+      "ok": true,
+      "status": 200,
+      "latency": 1291,
+      "size": 36313,
       "channels": null
     },
     "tv-9": {
@@ -272,186 +286,172 @@
       "latency": null,
       "error": "ENOTFOUND"
     },
-    "tv-10": {
-      "ok": true,
-      "status": 200,
-      "latency": 52,
-      "size": 71753,
-      "channels": null
-    },
-    "tv-6": {
-      "ok": true,
-      "status": 200,
-      "latency": 653,
-      "size": 59960,
-      "channels": 161
-    },
     "tv-13": {
       "ok": true,
       "status": 200,
-      "latency": 297,
+      "latency": 187,
       "size": 18598,
       "channels": 48
     },
-    "tv-7": {
+    "tv-11": {
       "ok": true,
       "status": 200,
-      "latency": 906,
-      "size": 8737,
-      "channels": 27
+      "latency": 402,
+      "size": 13614,
+      "channels": null
     },
-    "tv-12": {
+    "tv-4": {
       "ok": true,
       "status": 200,
-      "latency": 417,
-      "size": 9838,
+      "latency": 1544,
+      "size": 20660,
       "channels": null
     },
     "tv-16": {
       "ok": true,
       "status": 200,
-      "latency": 17,
+      "latency": 11,
       "size": 24889,
       "channels": 30
-    },
-    "tv-8": {
-      "ok": true,
-      "status": 200,
-      "latency": 896,
-      "size": 16543,
-      "channels": 24
-    },
-    "tv-11": {
-      "ok": true,
-      "status": 200,
-      "latency": 479,
-      "size": 13614,
-      "channels": null
-    },
-    "tv-17": {
-      "ok": true,
-      "status": 200,
-      "latency": 48,
-      "size": 45331,
-      "channels": 4
     },
     "tv-15": {
       "ok": true,
       "status": 200,
-      "latency": 139,
+      "latency": 95,
       "size": 30612,
       "channels": 2
+    },
+    "tv-17": {
+      "ok": true,
+      "status": 200,
+      "latency": 64,
+      "size": 45331,
+      "channels": 4
     },
     "tv-19": {
       "ok": true,
       "status": 200,
-      "latency": 57,
+      "latency": 13,
       "size": 51621,
       "channels": 2
-    },
-    "tv-20": {
-      "ok": true,
-      "status": 200,
-      "latency": 44,
-      "size": 64913,
-      "channels": 21
-    },
-    "tv-22": {
-      "ok": true,
-      "status": 200,
-      "latency": 53,
-      "size": 54884,
-      "channels": 93
     },
     "tv-14": {
       "ok": true,
       "status": 200,
-      "latency": 290,
+      "latency": 162,
       "size": 19728,
       "channels": 17
+    },
+    "tv-7": {
+      "ok": true,
+      "status": 200,
+      "latency": 1659,
+      "size": 8737,
+      "channels": 27
+    },
+    "tv-20": {
+      "ok": true,
+      "status": 200,
+      "latency": 82,
+      "size": 64913,
+      "channels": 21
+    },
+    "tv-8": {
+      "ok": true,
+      "status": 200,
+      "latency": 711,
+      "size": 16543,
+      "channels": 24
+    },
+    "tv-22": {
+      "ok": true,
+      "status": 200,
+      "latency": 59,
+      "size": 54884,
+      "channels": 93
+    },
+    "tv-12": {
+      "ok": true,
+      "status": 200,
+      "latency": 688,
+      "size": 9838,
+      "channels": null
+    },
+    "tv-18": {
+      "ok": true,
+      "status": 200,
+      "latency": 430,
+      "size": 18346,
+      "channels": null
     },
     "tv-23": {
       "ok": true,
       "status": 200,
-      "latency": 484,
+      "latency": 559,
       "size": 15131,
       "channels": 88
     },
     "tv-26": {
       "ok": true,
       "status": 200,
-      "latency": 634,
+      "latency": 420,
       "size": 2810,
       "channels": 3
-    },
-    "tv-18": {
-      "ok": true,
-      "status": 200,
-      "latency": 1372,
-      "size": 18346,
-      "channels": null
-    },
-    "tv-25": {
-      "ok": true,
-      "status": 200,
-      "latency": 1434,
-      "size": 14306,
-      "channels": null
     },
     "tv-27": {
       "ok": false,
       "status": 404,
-      "latency": 621,
+      "latency": 632,
       "error": "HTTP 404"
     },
     "tv-30": {
       "ok": true,
       "status": 200,
-      "latency": 150,
+      "latency": 48,
       "size": 1309,
       "channels": 18
     },
     "tv-31": {
       "ok": true,
       "status": 200,
-      "latency": 141,
+      "latency": 48,
       "size": 1949,
       "channels": 15
     },
-    "tv-32": {
+    "tv-25": {
       "ok": true,
       "status": 200,
-      "latency": 281,
-      "size": 6075,
+      "latency": 1140,
+      "size": 14306,
       "channels": null
     },
     "tv-24": {
       "ok": true,
       "status": 200,
-      "latency": 2733,
+      "latency": 1305,
       "size": 25891,
       "channels": 45
     },
     "tv-28": {
       "ok": true,
       "status": 200,
-      "latency": 1977,
+      "latency": 836,
       "size": 18774,
       "channels": null
     },
     "tv-29": {
       "ok": true,
       "status": 200,
-      "latency": 1967,
+      "latency": 828,
       "size": 18774,
       "channels": null
     },
-    "zb-1": {
+    "tv-32": {
       "ok": true,
       "status": 200,
-      "latency": 9872,
-      "size": 541734,
-      "channels": 7568
+      "latency": 354,
+      "size": 6075,
+      "channels": null
     },
     "tv-21": {
       "ok": false,
